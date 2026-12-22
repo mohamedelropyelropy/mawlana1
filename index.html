@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مولانا - Mawlana</title>
+<link rel="icon" href="img/logo.png">
+<style>
+*{ box-sizing:border-box; margin:0; padding:0; }
+
+body { font-family:Arial, sans-serif; background:#111; color:#fff; overflow-x:hidden; }
+a { text-decoration:none; }
+
+header { display:flex; justify-content:space-between; align-items:center; padding:12px 15px; background:#000; position:sticky; top:0; z-index:10; }
+header img { height:50px; width:auto; }
+header .logo-text { font-size:28px; font-weight:bold; }
+header .logo-text span { color:#d4af37; }
+header nav { display:flex; gap:15px; }
+header nav a { color:#fff; font-size:14px; }
+
+.hero-wrap { width:100%; }
+.hero-img { width:100%; height:auto; display:block; }
+.hero-text { text-align:center; padding:25px 15px 35px; }
+.hero-text h2 { font-size:55px; margin-bottom:10px; }
+.hero-text p { font-size:18px; color:#eee; margin-bottom:22px; }
+.btns { display:flex; flex-direction:column; gap:12px; align-items:center; }
+.btn-gold { background:#d4af37; color:#000; padding:14px 25px; border-radius:30px; font-weight:bold; font-size:16px; width:90%; max-width:320px; text-align:center; }
+.btn-white { border:1px solid #fff; color:#fff; padding:14px 25px; border-radius:30px; font-size:16px; width:90%; max-width:320px; text-align:center; }
+
+.section { padding:30px 12px; text-align:center; }
+.section h2 { font-size:32px; margin-bottom:8px; }
+.section p { color:#ccc; margin-bottom:20px; }
+.gallery { display:flex; flex-direction:column; gap:16px; max-width:900px; margin:auto; }
+.gallery img { width:100%; height:auto; display:block; border-radius:12px; }
+
+footer { text-align:center; padding:25px 15px 40px; background:#000; color:#aaa; font-size:14px; line-height:1.8; }
+
+@media (min-width:768px){
+  .btns { flex-direction:row; justify-content:center; }
+  .btn-gold, .btn-white { width:auto; padding:14px 35px; }
+  .gallery { display:grid; grid-template-columns:1fr 1fr 1fr; }
+  .hero-text h2 { font-size:70px; }
+  header { padding:15px 40px; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-text">مولانا <span>MAWLANA</span></div>
+  <img src="img/logo.png">
+  <nav><a href="#gallery">شغلنا</a><a href="#packages">تواصل</a></nav>
+</header>
+
+<div class="hero-wrap">
+  <img class="hero-img" src="img/hero.jpg">
+</div>
+<div class="hero-text">
+  <h2>مولانا</h2>
+  <p>بنوثق لحظتك .. عشان تعيش العمر كله</p>
+  <div class="btns">
+    <a class="btn-gold" href="https://wa.me/201125440982?text=أهلاً مولانا، عايز أحجز سيشن">احجز دلوقتي - Book Now</a>
+    <a class="btn-white" href="#gallery">شوف شغلنا</a>
+  </div>
+</div>
+
+<div class="section" id="gallery">
+  <h2>شغلنا</h2>
+  <p>مناسبات - خطوبة - أفراح - سيشنات</p>
+  <div class="gallery">
+    <img src="img/2.jpg">
+    <img src="img/3.jpg">
+    <img src="img/4.jpg">
+    <img src="img/5.jpg">
+    <img src="img/6.jpg">
+    <img src="img/7.jpg">
+    <img src="img/8.jpg">
+    <img src="img/9.jpg">
+    <img src="img/10.jpg">
+    <img src="img/11.jpg">
+    <img src="img/12.jpg">
+    <img src="img/13.jpg">
+  </div>
+</div>
+
+<footer>
+  مولانا - Mawlana Photography<br>
+  للحجز واتساب: 01125440982<br>
+  <div style="margin-top: 12px; display: flex; gap: 12px; justify-content: center;">
+    <a href="https://www.facebook.com/share/1AwR2BDXZm/" target="_blank" style="background: #1877f2; color: #fff; padding: 10px; border-radius: 25px; font-weight:bold ;">فيسبوك</a>
+    <a href="https://www.instagram.com/ibn_hassanein?dmpr=b3YyN2JjNjVwMzNm" target="_blank" style="background: #E1306C; color: #fff; padding: 10px; border-radius: 25px; font-weight:bold ;">انستجرام</a>
+  </div>
+   متاحين في كل المحافظات
+   
+لقد أرسلت
+<div style="padding:30px 12px; text-align:center; background:#1a1a1a;">
+  <h2 style="font-size:32px; margin-bottom:10px;">قيمنا ⭐</h2>
+  <p style="color:#ccc; margin-bottom:20px;">رأيك يهمنا، قيم شغلنا</p>
+
+  <div style="max-width:500px; margin:auto; background:#222; padding:20px; border-radius:12px;">
+    <div id="stars" style="font-size:35px; cursor:pointer; margin-bottom:15px;">
+      <span onclick="setStar(1)">☆</span>
+      <span onclick="setStar(2)">☆</span>
+      <span onclick="setStar(3)">☆</span>
+      <span onclick="setStar(4)">☆</span>
+      <span onclick="setStar(5)">☆</span>
+    </div>
+    <input id="rName" type="text" placeholder="اسمك" style="width:100%; padding:12px; border-radius:8px; border:none; margin-bottom:10px;">
+    <textarea id="rText" placeholder="اكتب رأيك في شغلنا..." style="width:100%; padding:12px; border-radius:8px; border:none; height:80px;"></textarea>
+    <button onclick="sendReview()" style="background:#d4af37; border:none; padding:14px; width:100%; border-radius:25px; font-weight:bold; font-size:16px; margin-top:12px; cursor:pointer;">ابعت التقييم على واتساب</button>
+  </div>
+  <script>
+  let myStars = 0;
+  function setStar(n){
+    myStars = n;
+    let s = document.querySelectorAll('#stars span');
+    s.forEach((el, i)=>{ el.textContent = i < n ? '★' : '☆'; el.style.color = i < n ? '#d4af37' : '#fff'; });
+  }
+  function sendReview(){
+    var clientName = document.getElementById('rName').value || 'عميل';
+    var clientText = document.getElementById('rText').value || '';
+    if(myStars==0){ alert('اختار عدد النجوم الأول'); return; }
+    var msg = 'تقييم جديد لمولانا - الاسم: ' + clientName + ' - التقييم: ' + myStars + ' من 5 - الرأي: ' + clientText;
+    window.open('https://wa.me/201125440982?text=' + encodeURIComponent(msg), '_blank');
+  }
+  </script>
+</footer>
+<a href="https://wa.me/201125440982?text=أهلاً مولانا، عايز أحجز سيشن" target="_blank" style="position:fixed; bottom:20px; left:20px; background:#25D366; color:#fff; width:55px; height:55px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:28px; z-index:100; box-shadow:0 4px 15px rgba(0,0,0,0.4);">💬</a>
+</body>
+</html>
